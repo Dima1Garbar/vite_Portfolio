@@ -38,7 +38,15 @@ function explorePage (){
     
     return (
         <div className="explore__page gray--page">
-            <h2 className="eplore__title title--size">Explore <span className="section__title--gradient">Project</span></h2>
+            <div className="page__descriptions ">
+                <h2 className="descriptions__title title--size">Explore <span className="section__title--gradient">Project</span></h2>
+                <p className="descriptions__text project--block">
+                    A modern frontend portfolio focused on clean design, clear structure, and usability.
+                    The project highlights responsive layouts, reusable components, and thoughtful UI interactions, 
+                    demonstrating a practical approach to real-world frontend development.
+                </p>
+            </div>
+            
             <div className="explore__windows">
                 <ExploreWindow url={exploreItems[currentIcons]?.url} description={exploreItems[currentIcons]?.description} />
                 <ExploreWindow url={exploreItems[nextIcons]?.url} description={exploreItems[nextIcons]?.description}/>

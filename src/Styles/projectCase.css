@@ -1,6 +1,7 @@
 .case__page{
-    height: 100vh;
     margin: 80px auto 0;
+    display: flex;
+    gap: 35px;
 }
 
 .project__preview{
@@ -8,3 +9,87 @@
     height: 40vh;
     object-fit: contain;
 }
+
+.project__description{
+    width: 90%;
+}
+
+.description__text{
+    font-size: 25px;
+    
+}
+
+.project__components{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+.components__used{
+    width: 35%;
+}
+
+.components_features{
+    width: 60%;
+}
+
+.components__item{
+    list-style: none;
+}
+
+.components__item::before{
+    content: "✓";
+    color: limegreen;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.project_hooks{
+    width: 90%;
+}
+
+.hooks__list{
+    display: flex;
+    justify-content: space-between;
+}
+
+.project__buutons{
+    width: 50%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.project__buutons--style{
+    height: 80px;
+    width: 250px;
+    font-size: 30px;
+    color: white;
+    border-radius: 10px;    
+
+}
+
+.project__live{
+    background: linear-gradient(
+        270deg,
+        #7b3ff4,
+        #b44cff,
+        #7b3ff4
+    );;
+}
+
+.project__github{
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.github__img{
+    width: 20%;
+    height: auto;
+    border-radius: 50%;
+    object-fit:contain;
+}
+
