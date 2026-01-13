@@ -1,0 +1,38 @@
+.navigation__bar{
+    height: 7vh;
+    display: flex;
+    align-items: center;
+    padding: 0 60px;    
+}
+
+.navigation__bar__btn{
+    font-size: 30px;
+    color: white;
+    border-radius: 999px;
+    cursor:pointer;
+    letter-spacing: 0.05em;
+    font-weight: 300;
+    border: 1px solid transparent;
+}
+
+.navigation__bar__btn--swap{
+    height: 70px;
+    font-size: 40px;
+    background: none;
+    border: none;
+}
+
+.navigation__bar__btn--contact{
+    height: 50px;
+    width: 250px;
+    background-color: rgb(39, 38, 38);
+    margin-left: auto;   
+}
+
+.navigation__bar__btn--menu{
+    height: 50px;
+    padding: 0 22px;
+    background: white;
+    color: black;
+    margin-left: 15px;            
+}

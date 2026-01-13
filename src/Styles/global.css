@@ -1,0 +1,114 @@
+.app-background{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: black;
+}
+
+.gray--page{
+    width: 90%;
+    background-color: rgb(39, 38, 38);
+    border-radius: 20px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.title--size{
+    font-size: 55px;
+}
+
+.section__title--gradient{
+    background: linear-gradient(
+        270deg,
+        #7b3ff4,
+        #b44cff,
+        #ff4ecd,
+        #7b3ff4
+    );
+    background-size: 600% 600%;
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+
+    animation: gradientFlow 4s ease infinite;
+}
+
+@keyframes gradientFlow {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+.carousel--button{
+    width: 50px;
+    height: 50px;
+    background-color: #7b3ff4;
+    border-radius: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border: none; 
+    box-shadow: 0 4px 8px rgba(123, 63, 244, 0.4); 
+    transition: background-color 0.3s ease;
+
+}
+
+.carousel--button:hover {
+  background-color: #6136cc; 
+}
+
+.carousel--button::before {
+    content: '';
+    display: inline-block;
+    border: solid white;
+    border-width: 0 4px 4px 0;
+    padding: 8px;
+}
+
+.carousel__button--left::before {
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg);
+}
+
+.carousel__button--right::before {
+  transform: rotate(-45deg);
+  -webkit-transform: rotate(-45deg);
+}
+
+.carousel__image{
+    height: 120px;
+    width: 120px;
+    background-size: 100% 100%;
+    object-fit: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.skills__list--size{
+    height: 50%;
+    width: 100%;
+}
+
+
+.skills__list--style{
+    list-style-type: circle;
+    list-style-position: inside;
+}
+
+
+.item--style{
+    font-size: 25px;
+    padding: 5px;
+}
+

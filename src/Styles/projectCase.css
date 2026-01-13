@@ -1,0 +1,10 @@
+.case__page{
+    height: 100vh;
+    margin: 80px auto 0;
+}
+
+.project__preview{
+    width: 70%;
+    height: 40vh;
+    object-fit: contain;
+}

@@ -1,0 +1,12 @@
+.fake-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  background: white;
+  border-radius: 50%;
+  pointer-events: none; /* ВАЖЛИВО */
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+}
