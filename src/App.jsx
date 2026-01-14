@@ -1,21 +1,25 @@
-import Navigation from "./Сomponents/Navigation.jsx"
-import Home from "./Home/home.jsx"
-import Cursor from './Сomponents/Cursor.jsx'
-import ExplorePage from "./ExplorePages/explorePage.jsx"
-import ProjectCase from "./ProjectCase/projectCase.jsx"
+import Navigation from "./components/Navigation.jsx"
+import Home from "./home/Home.jsx"
+import Cursor from './components/Cursor.jsx'
+import ExplorePage from "./explorePages/ExplorePage.jsx"
+import ProjectCase from "./projectCase/ProjectCase.jsx"
+import ContactForm from "./contactForm/ContactForm.jsx"
+import Footer from "./components/Footer.jsx"
 
-import './Styles/global.css'
+import './styles/global.css'
 
 
 function App() {
   return (
-    <div className="app-background">
+    <main className="app-background">
       <Cursor/>
       <Navigation/>
       <Home/>
       <ExplorePage/>
       <ProjectCase/>
-    </div>
+      <ContactForm/>
+      <Footer/> 
+    </main>
   );
 };
 

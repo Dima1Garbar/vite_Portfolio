@@ -1,8 +1,8 @@
-import "../Styles/projectCase.css"
+import "../styles/projectCase.css"
 import preview from "..//../img/photo_2026-01-11_14-28-02.jpg"
 import gitImg from "..//../img/github-6980894_1280.png"
 
-function projectCase () {
+function ProjectCase () {
     return (
         <div className="case__page gray--page ">
             <h1 className="project__title title--size"> Project Case <span className="section__title--gradient">Study</span></h1>
@@ -60,4 +60,4 @@ function projectCase () {
     )
 }
 
-export default projectCase
+export default ProjectCase

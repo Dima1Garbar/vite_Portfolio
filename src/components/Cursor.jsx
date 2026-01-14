@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import '../Styles/cursor.css'
+import '../styles/cursor.css'
 
  function Cursor() {
   useEffect(() => {

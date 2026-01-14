@@ -1,6 +1,6 @@
-import "../Styles/exploreWindow.css"
+import "../styles/exploreWindow.css"
 
-function exploreWindow ({url, description }){
+function ExploreWindow ({url, description }){
     return (
         <div className="explore__window">
             <img className="window__image" src={url} alt="Missed"></img>
@@ -9,4 +9,4 @@ function exploreWindow ({url, description }){
     )
 }
 
-export default exploreWindow
+export default ExploreWindow

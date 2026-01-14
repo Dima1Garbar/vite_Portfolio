@@ -1,10 +1,10 @@
 import React, { useState, useEffect, useMemo } from "react"
 
-import "../Styles/explorePage.css"
+import "../styles/explorePage.css"
 
-import ExploreWindow from "./exploreWindow.jsx"
+import ExploreWindow from "./ExploreWindow.jsx"
 
-function explorePage (){
+function ExplorePage (){
 
     const [currentIcons, setCurrentIcon] = useState(0);
     const [exploreItems, setExploreItems] = useState([]);
@@ -65,4 +65,4 @@ function explorePage (){
     )
 }
 
-export default explorePage
+export default ExplorePage

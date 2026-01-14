@@ -1,4 +1,4 @@
-import "../Styles/home.css"
+import "../styles/home.css"
 import heroImg from '..//../img/photo_2025-11-05_17-26-55.jpg'
 import React, { useState, useEffect } from "react"
 

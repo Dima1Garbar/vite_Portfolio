@@ -1,8 +1,8 @@
-import "../Styles/navigation.css";
+import "../styles/navigation.css";
 
 function Navigation() {
     return (
-        <div className="navigation__bar">
+        <navigator className="navigation__bar">
             <button className="navigation__bar__btn navigation__bar__btn--swap">
                 Day
             </button>
@@ -14,7 +14,7 @@ function Navigation() {
             <button className="navigation__bar__btn navigation__bar__btn--menu">
                 Menu
             </button>
-        </div>
+        </navigator>
     )
 };
 

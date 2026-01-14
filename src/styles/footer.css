@@ -1,0 +1,50 @@
+.footer__page{
+    margin-top: 70px;
+    height: 11vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.footer_line{
+    width: 90%;
+    border: none;
+    height: 3px;
+    background: linear-gradient(
+    270deg,
+    #7b3ff4,
+    #b44cff,
+    #ff4ecd,
+    #7b3ff4
+);
+}
+
+.footer__items{
+    width: 70%;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.footer__items__hero{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.items__hero__name{
+    font-size: 30px;
+}
+
+.footer__text{
+    font-size: 25px;
+}
+.footer__items__links{
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    font-size: 30px;
+}
