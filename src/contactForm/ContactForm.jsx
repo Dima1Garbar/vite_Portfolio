@@ -1,7 +1,7 @@
 import "../styles/contactForm.css"
 
-import { useState } from "react";
-function ContactForm (){
+import { useState, forwardRef } from "react";
+const ContactForm = forwardRef((props, ref) => {
     
     const [formData, setFormData] = useState({
         name: "",
@@ -23,7 +23,7 @@ function ContactForm (){
     }
 
     return (        
-        <div className="contact__page gray--page">
+        <section ref={ref} className="contact__page gray--page">
             <div className="contact__description">
                 <h2 className="description__title title--size">Let's <span className="section__title--gradient">Work</span> Together</h2>
                 <p className="description_text">I'm open to new opportunities and interesting frontend projects.</p>
@@ -60,8 +60,8 @@ function ContactForm (){
 
                  <button className="contact_button" type="submit">Send Message</button>
             </form >
-        </div>
+        </section>
     )
-}
+})
 
 export default ContactForm

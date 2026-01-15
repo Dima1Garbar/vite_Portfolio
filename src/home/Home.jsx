@@ -1,10 +1,8 @@
 import "../styles/home.css"
-import heroImg from '..//../img/photo_2025-11-05_17-26-55.jpg'
-import React, { useState, useEffect } from "react"
+import heroImg from '../../img/photo_2025-11-05_17-26-55.jpg'
+import React, { useState, useEffect, forwardRef } from "react"
 
-
-function Home (){
-
+const Home = forwardRef((props, ref) => {
     const [icons, setIcons] = useState([]);
     const [currentIcon, setCurrentIcon] = useState(0);
 
@@ -20,7 +18,7 @@ function Home (){
                 setIcons(objData);
             } catch (error) {
                console.error("Error: ", error);
-                }
+            }
         }
         loadData();
     }, []);
@@ -31,12 +29,11 @@ function Home (){
             if (direction  === 'left'){
                 return prev === 0 ? ObjLenght - 1 : prev - 1;}
             return prev === ObjLenght - 1 ? 0 : prev + 1;
-        }
-        )
+        })
     }
 
     return (
-        <div className="home__page">
+        <section ref={ref} className="home__page"> {}
             <div className="home__page__hero">
                 <h2 className="hero__heading">Dmytro Harbar</h2>
                 <div className="hero__biography hero--box-style">
@@ -61,12 +58,12 @@ function Home (){
                         <button 
                             className="carousel__button--left carousel--button"
                             onClick={() => switchCarouselIcon('left')}
-                            ></button>
-                        <img src={icons[currentIcon + 1]} className="carousel__image"></img>
+                        ></button>
+                        <img src={icons[currentIcon + 1]} className="carousel__image" alt="carousel" />
                         <button 
                             className="carousel__button--right carousel--button"
                             onClick={() => switchCarouselIcon('right')}
-                            ></button>
+                        ></button>
                     </div>
                 </div>
                 <div className="hero--box-style">
@@ -80,8 +77,8 @@ function Home (){
                     </ol>
                 </div>
            </div>
-        </div>
+        </section>
     )
-}
+})
 
-export default Home
+export default Home;
