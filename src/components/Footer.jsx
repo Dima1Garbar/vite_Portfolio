@@ -13,7 +13,7 @@ function Footer(){
             <ol className="footer__items__links">
                 <li><a>Contact</a></li>
                 <li>GitHun</li>
-                <li>LinkeLin</li>
+                <li>Linkedin</li>
             </ol>
         </div>
     </footer>

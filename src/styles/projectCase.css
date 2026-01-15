@@ -67,7 +67,10 @@
     font-size: 30px;
     color: white;
     border-radius: 10px;    
+}
 
+.project__buutons--style:hover{
+    opacity: 50%;
 }
 
 .project__live{

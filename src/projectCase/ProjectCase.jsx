@@ -3,6 +3,9 @@ import preview from "..//../img/photo_2026-01-11_14-28-02.jpg"
 import gitImg from "..//../img/github-6980894_1280.png"
 
 function ProjectCase () {
+
+    const gitLink = "https://github.com/Dima1Garbar/vite_Portfolio";
+
     return (
         <div className="case__page gray--page ">
             <h1 className="project__title title--size"> Project Case <span className="section__title--gradient">Study</span></h1>
@@ -52,9 +55,14 @@ function ProjectCase () {
             </div>
             <div className="project__buutons">
                 <button className="project__live project__buutons--style">Live Demo</button>
-                <button className="project__github project__buutons--style">
-                    <img className="github__img" src={gitImg} alt="Missed"/>
-                    GitHub Code</button>
+                <a href={gitLink} 
+                    target="_blank"
+                    className="disable--text-decoration ">
+                    <button className="project__github project__buutons--style">
+                        <img className="github__img" src={gitImg} alt="Missed"/>
+                        GitHub Code
+                        </button>
+                    </a>
             </div>
         </div>
     )

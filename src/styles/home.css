@@ -19,17 +19,20 @@
 
 
 .hero__heading{
+    text-shadow: 0 4px 20px rgba(0,0,0,0.08);
     text-align: center; 
     font-size: clamp(60px, 10vw, 150px);
     margin-top: 40px;
     color: transparent;
-    -webkit-text-stroke: 1px white;
+    -webkit-text-stroke: 1px var(--text);
 }
 
 .hero__image{
     height: 320px;
     width: 320px;
     border-radius: 50%;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    border: 6px solid var(--text);
 }
 
 .biography__title{
@@ -44,7 +47,6 @@
     width: 320px;
     min-height: 420px;
     height: auto;
-    color: white;
     display: flex;
     align-items: center;
     flex-direction: column;
@@ -82,3 +84,15 @@
     font-size: 30px;
 }
 
+.carousel__image{
+    height: 120px;
+    width: 120px;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 6px 6px;
+    border-radius: 999px;
+    background: var(--text);   
+    font-weight: 500;
+    object-fit: cover;
+}
